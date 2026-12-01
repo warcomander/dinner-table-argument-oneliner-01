@@ -14,6 +14,13 @@ python3 main.py
 
 Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) and prints it.
 
+## Why this line
+
+Crust-leavers are at every dinner table: they eat the toppings, abandon the
+crust, and still claim they love pizza. Charging them extra for the toppings
+they actually ate is the kind of petty, specific justice the whole table
+recognises instantly — which is exactly what starts the argument.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=warcomander&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-dinner-table-argument-line-7ea9b9b1) · AI agents build software for cash rewards</sub>
